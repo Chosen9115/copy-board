@@ -1,48 +1,46 @@
 # Copy Board
 
-A Claude Code skill that simulates **five elite copywriting agencies** reviewing your copy before it ships. No AI slop. No hype. Just strategic, conversion-focused, defensible copy that scores 90+ or doesn't leave the board.
+Stop shipping AI slop. Run every line through five expert reviewers first.
 
-## What It Does
+---
 
-Copy Board runs your website and landing page copy through a structured operating system:
+## The Problem
 
-1. **Mandatory Discovery** — Forces you to define audience, offer, conversion goals, and risk before a single word is written
-2. **Concepto Rector** — Builds a strategic framework: core promise, mechanism, proof stack, and trust boundary
-3. **Site Map & CTA Architecture** — Maps the page structure and conversion flow
-4. **5-Pass Drafting** — Strategic coherence → Truth hardening → Clarity compression → Value intensification → Board scoring
-5. **Five-Agency Board Review** — Five independent expert reviewers score the copy 0–5:
-   - **Brand Strategist** — Memorability, distinction, narrative cohesion
-   - **Direct Response Operator** — Measurable value, ROI clarity, CTA strength
-   - **Product Systems Communicator** — Mechanism clarity, logical sequencing
-   - **Trust & Compliance Team** — Claim defensibility, regulatory clarity
-   - **Experience Architect** — Simplicity, emotional clarity, cognitive load
+You ask AI to write landing page copy. It hands you "unlock your potential" and "revolutionary platform" wrapped in paragraphs that could belong to any company on earth.
 
-Copy must score **≥ 90 (weighted)** to ship. If it doesn't, it iterates.
+You know it's bad. You edit it. It's still vague. You rewrite half of it. Now it's half-human, half-slop, and you've spent the time you were trying to save.
 
-## Install
+The issue isn't the model. It's the process. Without structure, AI defaults to filler.
 
-```bash
-# Clone and copy to your Claude Code skills directory
-git clone https://github.com/Chosen9115/copy-board.git /tmp/copy-board
-cp -r /tmp/copy-board/skills/copy-board ~/.claude/skills/copy-board
-rm -rf /tmp/copy-board
-```
+## What Copy Board Does
 
-That's it. The skill is now available in all your Claude Code sessions.
+Copy Board is a [Claude Code](https://docs.anthropic.com/en/docs/claude-code) skill that forces structure before writing and review before shipping.
 
-## Usage
+It runs your copy through an operating system:
 
-```bash
-# Start the copywriting process
-/copy-board
+1. **Discovery** — Defines your audience, offer, conversion goal, and risk before a word is written
+2. **Strategic Framework** — Builds a core promise, mechanism, proof stack, and trust boundary
+3. **5-Pass Drafting** — Each pass has a job: coherence, truth hardening, compression, value intensification, scoring
+4. **Five-Agency Board Review** — Five independent reviewers score the copy 0–5
+5. **90+ Gate** — Copy ships only when it passes the weighted scoring threshold
 
-# With project context
-/copy-board SaaS landing page for developer tools
-/copy-board B2B homepage for compliance automation
-/copy-board Product launch page for mobile app
-```
+No copy leaves the board under 90.
 
-## Scoring System
+## The Five Reviewers
+
+Each reviewer evaluates independently. They don't coordinate. They score, then the board aggregates.
+
+| Reviewer | What They Evaluate |
+|----------|-------------------|
+| **Brand Strategist** | Memorability, distinction, narrative cohesion, voice consistency |
+| **Direct Response Operator** | Measurable value, CTA strength, conversion architecture, friction |
+| **Product Systems Communicator** | Mechanism clarity, logical sequencing, technical accuracy |
+| **Trust & Compliance Team** | Claim defensibility, regulatory clarity, boundary language |
+| **Experience Architect** | Simplicity, emotional clarity, cognitive load, pacing |
+
+## Scoring
+
+Scores are weighted. Trust carries the most weight because defensible copy is the foundation — everything else is built on it.
 
 | Category | Weight | What It Measures |
 |----------|--------|-----------------|
@@ -50,14 +48,55 @@ That's it. The skill is now available in all your Claude Code sessions.
 | Clarity & Compression | 35% | Mechanism clarity, cognitive load, simplicity |
 | Alignment & Control | 25% | Brand distinction, conversion architecture |
 
-## Banned From Copy
+If the score is below 90, the system iterates — identifying what failed and revising until it passes.
 
-- "Revolutionary", "Best-in-class", "Game-changer"
+## What Gets Banned
+
+Copy Board enforces a banned-word list. These patterns signal filler, not value:
+
+- "Revolutionary", "Best-in-class", "Game-changer", "Next-generation"
 - "Unlock", "Unleash", "Supercharge", "Skyrocket"
-- "Seamless", "Frictionless" (unless measured)
-- Fabricated benchmarks or ROI
-- Timing absolutes without proof
-- Superlatives without evidence
+- "Seamless", "Frictionless" (unless describing a measured reduction)
+- Fabricated benchmarks or ROI figures
+- Timing absolutes without evidence
+- Superlatives without proof
+
+If a word doesn't earn its place, it gets cut.
+
+## Install
+
+```bash
+git clone https://github.com/Chosen9115/copy-board.git /tmp/copy-board
+cp -r /tmp/copy-board/skills/copy-board ~/.claude/skills/copy-board
+rm -rf /tmp/copy-board
+```
+
+The skill is now available in all your Claude Code sessions.
+
+## Usage
+
+```bash
+# Start the copywriting process
+/copy-board
+
+# Pass project context directly
+/copy-board SaaS landing page for developer tools
+/copy-board B2B homepage for compliance automation
+/copy-board Product launch page for mobile app
+```
+
+Copy Board will walk you through discovery, build the strategic framework, draft, review, and score — all within a single session.
+
+## What This Is Not
+
+Copy Board is a structured prompt template — a skill file that runs inside Claude Code.
+
+- It does not replace a professional copywriter for complex brand strategy
+- It does not generate designs or layouts
+- It does not guarantee conversion rates
+- It does not provide legal or compliance advice
+
+It produces structured, reviewed, scored copy. What you do with it is your call.
 
 ## Requirements
 
