@@ -22,8 +22,13 @@ Copy must score **≥ 90 (weighted)** to ship. If it doesn't, it iterates.
 ## Install
 
 ```bash
-claude plugin install <your-github-username>/copy-board
+# Clone and copy to your Claude Code skills directory
+git clone https://github.com/Chosen9115/copy-board.git /tmp/copy-board
+cp -r /tmp/copy-board/skills/copy-board ~/.claude/skills/copy-board
+rm -rf /tmp/copy-board
 ```
+
+That's it. The skill is now available in all your Claude Code sessions.
 
 ## Usage
 
